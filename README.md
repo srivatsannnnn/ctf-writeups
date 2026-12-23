@@ -1,10 +1,35 @@
 # CTF writeups
 
-I study cybersecurity through capture-the-flag challenges. These notes follow the evidence from the first observation to the check that settled the question, or the point where the investigation stopped.
+## 🏆 [1st place · EyesOpenCTF26](events/eyesopenctf/README.md)
 
-**226 challenge records**  ·  **6 named competitions**  ·  **3 additional source groups**
+**battlemaker · 31 solves · 11,325 points**  
+[Official scoreboard](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/scoreboard) · [My solve history](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/teams/141) · [CTFtime](https://ctftime.org/team/456996)
 
-[Browse by topic](TOPICS.md) · [Browse by outcome](OUTCOMES.md) · [Partial investigations](PARTIAL.md) · [Team October](OCTOBER.md)
+I competed solo as battlemaker at EyesOpenCTF26. My 31 solves earned 11,075 points. A 250-point post-event award for Poisoned Memory brought the total to 11,325.
+
+Three investigations from the event cover [a damaged drive](events/eyesopenctf/challenges/assas-burned-drive.md), [a reverse engineering challenge](events/eyesopenctf/challenges/the-second-observer.md) and [a gap in the Port Aurora logs](events/eyesopenctf/challenges/seven-missing-minutes.md).
+
+## Explore the portfolio
+
+**262 records** · 229 writeups and investigation notes · 33 result-only records
+
+[Competition results](RESULTS.md) · [Topics](TOPICS.md) · [Outcomes](OUTCOMES.md) · [Partial attempts](PARTIAL.md) · [Team October report](OCTOBER.md)
+
+I study cybersecurity through capture-the-flag competitions. My notes cover what I tried, how the evidence changed the investigation and what I could verify. Team results are credited separately.
+
+## Competition results
+
+| Competition | Entry | Place | Points | Evidence |
+| --- | --- | --- | --- | --- |
+| [EyesOpenCTF26](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/scoreboard) | battlemaker | 1st | 11,325 | 31 solves + 250-point award |
+| [CryoVault finals](https://ctftime.org/event/3442) | October | 4th of 36 | 9,118 | Team standing |
+| [CryoVault qualifier](https://ctftime.org/event/3441) | October | 20th of 491 | 5,062 | 62 report entries |
+| [SudoCrypt v16.0](https://ctftime.org/event/3443) | October | 30th | 2,000 | Team standing |
+| [Securinets Quals](https://ctftime.org/event/3364/) | Octoberr | 108th of 321 | 1,869 | Team standing |
+| [Sherlock’d qualifier](https://ctftime.org/event/3543) | October | 121st of 396 | 1,150 | Team standing |
+| [HI Cyber Con](https://ctftime.org/event/3460) | October | 248th of 1,118 | 2,006 | 35 team solves |
+
+[October on CTFtime](https://ctftime.org/team/451900) · [battlemaker on CTFtime](https://ctftime.org/team/456996) · [Octoberr at Securinets](https://ctftime.org/team/452475)
 
 ## Start here
 
@@ -22,8 +47,8 @@ I study cybersecurity through capture-the-flag challenges. These notes follow th
 | Event or group | Records | Frequent topics |
 | --- | --- | --- |
 | [CryoVault 2026](events/cryovault-2026/README.md) | 138 | Forensics, Cryptography, Reverse engineering |
-| [EyesOpenCTF](events/eyesopenctf/README.md) | 7 | Web and services, Reverse engineering, OSINT and puzzles |
-| [hiCTF](events/hictf/README.md) | 31 | Forensics, Reverse engineering, Cryptography |
+| [EyesOpenCTF](events/eyesopenctf/README.md) | 32 | Forensics, Web and services, Systems and devices |
+| [hiCTF](events/hictf/README.md) | 42 | Forensics, Reverse engineering, OSINT and puzzles |
 | [Orion InfoSystems](events/orion-infosystems/README.md) | 1 | Web and services |
 | [QWERTZ 99-100-1337](events/qwertz-99-100-1337/README.md) | 1 | Forensics |
 | [Securinets](events/securinets/README.md) | 14 | Reverse engineering, Cryptography, Web and services |
@@ -35,10 +60,10 @@ CryoVault includes qualifier and finals material. Orion InfoSystems and QWERTZ a
 
 ## Reading the results
 
-Only **4** entries have an explicit correct verdict from a competition platform. **2** more have participant confirmation. A local checker, a response from a challenge service and a scoreboard verdict answer different questions. Each page identifies which evidence survives.
+The official solve lists confirm **31 EyesOpenCTF solves** and **35 HI Cyber Con team solves**. The event pages distinguish technical notes from score records. A local program response or a candidate documented during an investigation may differ from the eventual competition result.
 
-The [outcome index](OUTCOMES.md) includes failed attempts and unresolved cases. Entries with a corrected result preserve the earlier failure in the investigation.
+The [outcome index](OUTCOMES.md) separates platform decisions, local checks, participant reports, unsuccessful submissions and unfinished attempts.
 
 ## Credits and scope
 
-This collection includes personal investigations and work documented by Team October. The 62 team entries credit the contributor named in the report. Partial notes describe the evidence available at the time. Challenge flags, access details, private identifiers and operational attack instructions are omitted.
+The [Team October report](OCTOBER.md) names the contributor for each of its 62 entries. The portfolio omits flags, access details, private identifiers and operational attack instructions.

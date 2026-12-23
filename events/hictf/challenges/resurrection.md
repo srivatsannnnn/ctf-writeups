@@ -2,7 +2,11 @@
 
 # Resurrection
 
-**Disk forensics**  ·  **Local check**
+**Forensics · 59 points · Team October**
+
+**Team solve** · Investigation notes · [Official October profile](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a)
+
+**Time from event start** · T+1h 55m
 
 Reassemble five ordered fragments from the damaged volume.
 
@@ -23,6 +27,10 @@ Positions two, three and five came from NTFS runlist lengths, gaps in journal ti
 | Orphan allocation bits | Fifth segment |
 | Executable overlay and binary event-log data | Two outstanding segments recovered on review |
 
-## Outcome
+## Original investigation
 
 All five segments were recovered and checked locally. The earlier three-segment status is superseded.
+
+## Team result
+
+The [published results](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a) confirm that October solved **RESURRECTION (Operation Eclipse Void)** for 59 points. The event profile credits the team.

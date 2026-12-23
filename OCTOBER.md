@@ -2,7 +2,7 @@
 
 # Team October · CryoVault 2026
 
-The report lists 62 entries, including two credited to STAYLEZOMBIE and 60 credited to battlemaker. The team reported 20th place and 5,062 points. Page ranges follow the original report. Entry status reflects the available verification evidence.
+The report lists 62 entries, including two credited to STAYLEZOMBIE and 60 credited to battlemaker. October placed [20th of 491 with 5,062 points in the qualifier](https://ctftime.org/event/3441). The [finals result](https://ctftime.org/event/3442) was 4th of 36 with 9,118 points. Page ranges follow the original report. Entry status reflects the available verification evidence.
 
 | Entry | Challenge | Pages | Credit | Outcome |
 | --- | --- | --- | --- | --- |

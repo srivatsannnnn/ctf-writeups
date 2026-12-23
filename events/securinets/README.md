@@ -1,5 +1,7 @@
 # Securinets
 
+**Octoberr · [108th of 321 in the qualifiers](https://ctftime.org/event/3364/) · 1,869 points**
+
 [All events](../../README.md) · [By outcome](../../OUTCOMES.md)
 
 14 challenge records. 8 partial · 2 local check · 2 rejected · 2 service response.
@@ -22,3 +24,8 @@
 | [Silent Tone](challenges/silent-tone.md) | Forensics | Rejected |
 | [Tessera](challenges/tessera.md) | Web | Partial |
 | [Void](challenges/void.md) | Binary exploitation | Partial |
+
+
+## Possible title match
+
+The [event catalog](https://ctftime.org/event/3364/tasks/) includes DumPwn. The [surviving brief](../unspecified-ctf/challenges/dumpwn.md) lacks an event name, so it stays under unassigned tasks pending a stronger match.

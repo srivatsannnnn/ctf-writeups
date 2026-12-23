@@ -2,18 +2,82 @@
 
 # Outcomes
 
-[Accepted (4)](#accepted) · [Player confirmed (2)](#player-confirmed) · [Local check (84)](#local-check) · [Service response (38)](#service-response) · [Reported (10)](#reported) · [Unverified (10)](#unverified) · [Rejected (17)](#rejected) · [Partial (53)](#partial) · [No outcome (8)](#no-outcome)
+[Accepted (66)](#accepted) · [Player confirmed (1)](#player-confirmed) · [Local check (69)](#local-check) · [Service response (32)](#service-response) · [Reported (10)](#reported) · [Unverified (9)](#unverified) · [Rejected (17)](#rejected) · [Partial (51)](#partial) · [No outcome (7)](#no-outcome)
 
 ## Accepted
 
-An account record describes an explicit correct verdict from the competition platform.
+[31 EyesOpenCTF solves](events/eyesopenctf/README.md) · [35 HI Cyber Con team solves](events/hictf/README.md)
+
+The competition platform lists a solve for the named entry. Team results are credited to the team. A solve record may have no surviving technical walkthrough.
 
 | Challenge | Event or group | Discipline | Outcome |
 | --- | --- | --- | --- |
+| [Apex Settlement Engine](events/hictf/challenges/apex-settlement-engine.md) | hiCTF | Binary exploitation | Accepted |
+| [Assa’s Burned Drive](events/eyesopenctf/challenges/assas-burned-drive.md) | EyesOpenCTF | Forensics | Accepted |
 | [Assa’s Maze](events/eyesopenctf/challenges/assas-maze.md) | EyesOpenCTF | Reverse engineering | Accepted |
+| [Borrowed Identities](events/eyesopenctf/challenges/borrowed-identities.md) | EyesOpenCTF | Web | Accepted |
+| [Broken Signals](events/hictf/challenges/broken-signals.md) | hiCTF | File forensics | Accepted |
+| [C3 Vault](events/hictf/challenges/c3-vault.md) | hiCTF | Hardware | Accepted |
+| [ChronoGrind](events/hictf/challenges/chronogrind.md) | hiCTF | Cryptography | Accepted |
+| [Cipher](events/hictf/challenges/cipher.md) | hiCTF | Mobile | Accepted |
+| [Cipher Cascade](events/hictf/challenges/cipher-cascade.md) | hiCTF | Encoding | Accepted |
+| [Cleartext Echo](events/eyesopenctf/challenges/cleartext-echo.md) | EyesOpenCTF | Forensics | Accepted |
+| [Cold Beacon](events/hictf/challenges/cold-beacon.md) | hiCTF | Reverse engineering | Accepted |
+| [Dead Air](events/hictf/challenges/dead-air.md) | hiCTF | Audio forensics | Accepted |
+| [Dead Memory](events/eyesopenctf/challenges/dead-memory.md) | EyesOpenCTF | Pwn | Accepted |
+| [Dormant Signer](events/hictf/challenges/dormant-signer.md) | hiCTF | Blockchain | Accepted |
+| [Echoes of a Forgotten Canvas](events/hictf/challenges/echoes-of-a-forgotten-canvas.md) | hiCTF | Steganography | Accepted |
+| [Epsilon Drift](events/hictf/challenges/epsilon-drift.md) | hiCTF | Reverse engineering | Accepted |
+| [Forgotten Secrets](events/hictf/challenges/forgotten-secrets.md) | hiCTF | Miscellaneous | Accepted |
+| [Ghost in RAM](events/hictf/challenges/ghost-in-ram.md) | hiCTF | Memory forensics | Accepted |
+| [Ghost in the Wire](events/hictf/challenges/ghost-in-the-wire.md) | hiCTF | Network forensics | Accepted |
+| [Last Execution](events/hictf/challenges/last-execution.md) | hiCTF | Reverse engineering | Accepted |
+| [Log Jam](events/hictf/challenges/log-jam.md) | hiCTF | Cryptography | Accepted |
+| [Memory Liar](events/hictf/challenges/memory-liar.md) | hiCTF | Memory forensics | Accepted |
+| [Memory of Janus](events/eyesopenctf/challenges/memory-of-janus.md) | EyesOpenCTF | Forensics | Accepted |
 | [Meridian’s Shadow](events/eyesopenctf/challenges/meridians-shadow.md) | EyesOpenCTF | OSINT | Accepted |
+| [Night Batch](events/hictf/challenges/night-batch.md) | hiCTF | Reverse engineering | Accepted |
+| [Obfuscated Flow](events/hictf/challenges/obfuscated-flow.md) | hiCTF | Reverse engineering | Accepted |
+| [Overgrowth](events/hictf/challenges/overgrowth.md) | hiCTF | Web | Accepted |
+| [Paper Trail](events/hictf/challenges/paper-trail.md) | hiCTF | Document forensics | Accepted |
+| [Permission to Open](events/eyesopenctf/challenges/permission-to-open.md) | EyesOpenCTF | AI security | Accepted |
+| [Pruned Ledger](events/hictf/challenges/pruned-ledger.md) | hiCTF | Blockchain forensics | Accepted |
+| [Quiet Upgrade](events/hictf/challenges/quiet-upgrade.md) | hiCTF | Blockchain | Accepted |
+| [Resurrection](events/hictf/challenges/resurrection.md) | hiCTF | Disk forensics | Accepted |
+| [Rocinate](events/hictf/challenges/rocinate.md) | hiCTF | Cryptography | Accepted |
+| [Roof of Africa](events/hictf/challenges/roof-of-africa.md) | hiCTF | Steganography | Accepted |
 | [Seven Missing Minutes](events/eyesopenctf/challenges/seven-missing-minutes.md) | EyesOpenCTF | Incident response | Accepted |
+| [Shadow Identity](events/hictf/challenges/shadow-identity.md) | hiCTF | OSINT | Accepted |
+| [Snapfile](events/hictf/challenges/snapfile.md) | hiCTF | Reverse engineering | Accepted |
+| [Tasmota Vault](events/hictf/challenges/tasmota-vault.md) | hiCTF | Hardware forensics | Accepted |
+| [The Abandoned Reception](events/eyesopenctf/challenges/the-abandoned-reception.md) | EyesOpenCTF | Web | Accepted |
+| [The Architects’ Language](events/eyesopenctf/challenges/the-architects-language.md) | EyesOpenCTF | Reverse engineering | Accepted |
+| [The Buried Archive](events/eyesopenctf/challenges/the-buried-archive.md) | EyesOpenCTF | Web | Accepted |
+| [The Choir Seed](events/eyesopenctf/challenges/the-choir-seed.md) | EyesOpenCTF | Reverse engineering | Accepted |
+| [The Compression Event](events/eyesopenctf/challenges/the-compression-event.md) | EyesOpenCTF | Forensics | Accepted |
+| [The Control Graph](events/eyesopenctf/challenges/the-control-graph.md) | EyesOpenCTF | Web | Accepted |
+| [The Courier’s List](events/eyesopenctf/challenges/the-couriers-list.md) | EyesOpenCTF | Forensics | Accepted |
+| [The False Guardian](events/eyesopenctf/challenges/the-false-guardian.md) | EyesOpenCTF | Web | Accepted |
+| [The First Photograph](events/eyesopenctf/challenges/the-first-photograph.md) | EyesOpenCTF | Forensics | Accepted |
+| [The Foxglove Trace](events/hictf/challenges/the-foxglove-trace.md) | hiCTF | Miscellaneous | Accepted |
+| [The Frozen Skyline](events/eyesopenctf/challenges/the-frozen-skyline.md) | EyesOpenCTF | Crypto | Accepted |
+| [The Glass Ledger](events/eyesopenctf/challenges/the-glass-ledger.md) | EyesOpenCTF | Crypto | Accepted |
+| [The Graph of Worlds](events/eyesopenctf/challenges/the-graph-of-worlds.md) | EyesOpenCTF | Web | Accepted |
+| [The Hidden Blueprint](events/eyesopenctf/challenges/the-hidden-blueprint.md) | EyesOpenCTF | Forensics | Accepted |
+| [The Impossible Street](events/eyesopenctf/challenges/the-impossible-street.md) | EyesOpenCTF | Cloud | Accepted |
+| [The Last Warning](events/eyesopenctf/challenges/the-last-warning.md) | EyesOpenCTF | Forensics | Accepted |
+| [The Leaking Console](events/eyesopenctf/challenges/the-leaking-console.md) | EyesOpenCTF | Pwn | Accepted |
+| [The Low Beacon](events/eyesopenctf/challenges/the-low-beacon.md) | EyesOpenCTF | Crypto | Accepted |
 | [The Observer Test](events/eyesopenctf/challenges/the-observer-test.md) | EyesOpenCTF | Reverse engineering | Accepted |
+| [The Office of Silence](events/eyesopenctf/challenges/the-office-of-silence.md) | EyesOpenCTF | Forensics | Accepted |
+| [The Root Key](events/eyesopenctf/challenges/the-root-key.md) | EyesOpenCTF | Crypto | Accepted |
+| [The Second Observer](events/eyesopenctf/challenges/the-second-observer.md) | EyesOpenCTF | Reverse engineering | Accepted |
+| [The Unmarked Entrance](events/eyesopenctf/challenges/the-unmarked-entrance.md) | EyesOpenCTF | OSINT | Accepted |
+| [Titan Relay](events/hictf/challenges/titan-relay.md) | hiCTF | Binary exploitation | Accepted |
+| [VaultKeeper](events/hictf/challenges/vaultkeeper.md) | hiCTF | Mobile | Accepted |
+| [Warden’s Maze](events/hictf/challenges/wardens-maze.md) | hiCTF | Game analysis | Accepted |
+| [Whispers in the Margin](events/hictf/challenges/whispers-in-the-margin.md) | hiCTF | Steganography | Accepted |
+| [Zanzibar Whisper](events/hictf/challenges/zanzibar-whisper.md) | hiCTF | Steganography | Accepted |
 
 ## Player confirmed
 
@@ -21,7 +85,6 @@ The participant explicitly confirmed platform acceptance without a captured chec
 
 | Challenge | Event or group | Discipline | Outcome |
 | --- | --- | --- | --- |
-| [Dead Air](events/hictf/challenges/dead-air.md) | hiCTF | Audio forensics | Player confirmed |
 | [Insanity Check #3](events/cryovault-2026/qualifier/insanity-check-3.md) | CryoVault 2026 | Miscellaneous | Player confirmed |
 
 ## Local check
@@ -36,25 +99,18 @@ The record describes a successful artifact check, simulation or reconstruction. 
 | [Borrowed Address — Frozen Ledger](events/cryovault-2026/finals/borrowed-address-frozen-ledger.md) | CryoVault 2026 | Forensics | Local check |
 | [brine](events/cryovault-2026/qualifier/brine.md) | CryoVault 2026 | Cryptography | Local check |
 | [Broken Interpreter](events/cryovault-2026/finals/broken-interpreter.md) | CryoVault 2026 | Reverse engineering | Local check |
-| [Broken Signals](events/hictf/challenges/broken-signals.md) | hiCTF | File forensics | Local check |
 | [Carbon Without an Original](events/cryovault-2026/finals/carbon-without-an-original.md) | CryoVault 2026 | Mobile forensics | Local check |
-| [Cipher](events/hictf/challenges/cipher.md) | hiCTF | Mobile | Local check |
-| [Cipher Cascade](events/hictf/challenges/cipher-cascade.md) | hiCTF | Encoding | Local check |
-| [Cold Beacon](events/hictf/challenges/cold-beacon.md) | hiCTF | Reverse engineering | Local check |
 | [COLDREAD](events/cryovault-2026/finals/coldread.md) | CryoVault 2026 | Reverse engineering | Local check |
 | [DeadBit Thermostat](events/cryovault-2026/finals/deadbit-thermostat.md) | CryoVault 2026 | Embedded forensics | Local check |
 | [Deduction From the Noise](events/sherlock-ctf/challenges/deduction-from-the-noise.md) | Sherlock CTF | Image forensics | Local check |
 | [ECHO-9](events/cryovault-2026/qualifier/echo-9.md) | CryoVault 2026 | IoT | Local check |
-| [Echoes of a Forgotten Canvas](events/hictf/challenges/echoes-of-a-forgotten-canvas.md) | hiCTF | Steganography | Local check |
 | [End Mark](events/cryovault-2026/qualifier/end-mark.md) | CryoVault 2026 | Forensics | Local check |
 | [Entropy Collapse](events/cryovault-2026/finals/entropy-collapse.md) | CryoVault 2026 | Cryptography | Local check |
 | [Faraday Cage](events/cryovault-2026/qualifier/faraday-cage.md) | CryoVault 2026 | Mobile | Local check |
 | [free-lunch](events/cryovault-2026/qualifier/free-lunch.md) | CryoVault 2026 | Cryptography | Local check |
 | [Frost Crate](events/cryovault-2026/finals/frost-crate.md) | CryoVault 2026 | Forensics | Local check |
 | [Frost Ledger](events/cryovault-2026/qualifier/frost-ledger.md) | CryoVault 2026 | Forensics | Local check |
-| [Ghost in RAM](events/hictf/challenges/ghost-in-ram.md) | hiCTF | Memory forensics | Local check |
 | [Ghost in the Spooler](events/cryovault-2026/qualifier/ghost-in-the-spooler.md) | CryoVault 2026 | Forensics | Local check |
-| [Ghost in the Wire](events/hictf/challenges/ghost-in-the-wire.md) | hiCTF | Network forensics | Local check |
 | [Ghost of the Red City](events/sudocrypt/challenges/ghost-of-the-red-city.md) | SudoCrypt | Game analysis | Local check |
 | [GHOST-13](events/cryovault-2026/qualifier/ghost-13.md) | CryoVault 2026 | IoT | Local check |
 | [Ghosts in the Bulb](events/cryovault-2026/qualifier/ghosts-in-the-bulb.md) | CryoVault 2026 | Forensics | Local check |
@@ -68,10 +124,8 @@ The record describes a successful artifact check, simulation or reconstruction. 
 | [Last Packet](events/cryovault-2026/qualifier/last-packet.md) | CryoVault 2026 | Forensics | Local check |
 | [leaky-eval](events/cryovault-2026/qualifier/leaky-eval.md) | CryoVault 2026 | Cryptography | Local check |
 | [Ledger](events/cryovault-2026/qualifier/ledger.md) | CryoVault 2026 | Reverse engineering | Local check |
-| [Log Jam](events/hictf/challenges/log-jam.md) | hiCTF | Cryptography | Local check |
 | [Lossless, Not Harmless](events/cryovault-2026/qualifier/lossless-not-harmless.md) | CryoVault 2026 | Forensics | Local check |
 | [Lying Code](events/cryovault-2026/finals/lying-code.md) | CryoVault 2026 | Cryptography | Local check |
-| [Memory Liar](events/hictf/challenges/memory-liar.md) | hiCTF | Memory forensics | Local check |
 | [Mirror Garden](events/cryovault-2026/qualifier/mirror-garden.md) | CryoVault 2026 | Mobile | Local check |
 | [Monodromy](events/cryovault-2026/qualifier/monodromy.md) | CryoVault 2026 | Cryptography | Local check |
 | [neve](events/cryovault-2026/qualifier/neve.md) | CryoVault 2026 | Cryptography | Local check |
@@ -79,23 +133,17 @@ The record describes a successful artifact check, simulation or reconstruction. 
 | [osint-2](events/sudocrypt/challenges/osint-2.md) | SudoCrypt | OSINT | Local check |
 | [Ouroboros](events/cryovault-2026/qualifier/ouroboros.md) | CryoVault 2026 | Reverse engineering | Local check |
 | [Palimpest](events/cryovault-2026/qualifier/palimpest.md) | CryoVault 2026 | Reverse engineering | Local check |
-| [Paper Trail](events/hictf/challenges/paper-trail.md) | hiCTF | Document forensics | Local check |
 | [Parallax](events/cryovault-2026/qualifier/parallax.md) | CryoVault 2026 | Cryptography | Local check |
 | [Phantom Mesh](events/cryovault-2026/qualifier/phantom-mesh.md) | CryoVault 2026 | Forensics | Local check |
 | [Phantom VM](events/cryovault-2026/finals/phantom-vm.md) | CryoVault 2026 | Reverse engineering | Local check |
 | [PHANTOM-15](events/cryovault-2026/qualifier/phantom-15.md) | CryoVault 2026 | IoT | Local check |
 | [Posthumous](events/cryovault-2026/finals/posthumous.md) | CryoVault 2026 | Mobile forensics | Local check |
-| [Pruned Ledger](events/hictf/challenges/pruned-ledger.md) | hiCTF | Blockchain forensics | Local check |
 | [Read Receipt](events/cryovault-2026/finals/read-receipt.md) | CryoVault 2026 | Forensics | Local check |
 | [Redslayer112’s Special](events/cryovault-2026/finals/redslayer112s-special.md) | CryoVault 2026 | Cryptography | Local check |
-| [Resurrection](events/hictf/challenges/resurrection.md) | hiCTF | Disk forensics | Local check |
 | [Revenant](events/securinets/challenges/revenant.md) | Securinets | Reverse engineering | Local check |
-| [Rocinate](events/hictf/challenges/rocinate.md) | hiCTF | Cryptography | Local check |
 | [Signed, But Which Original?](events/cryovault-2026/qualifier/signed-but-which-original.md) | CryoVault 2026 | Forensics | Local check |
 | [Sleeper](events/cryovault-2026/finals/sleeper.md) | CryoVault 2026 | Machine learning | Local check |
-| [Snapfile](events/hictf/challenges/snapfile.md) | hiCTF | Reverse engineering | Local check |
 | [sparse-change](events/cryovault-2026/qualifier/sparse-change.md) | CryoVault 2026 | Cryptography | Local check |
-| [Tasmota Vault](events/hictf/challenges/tasmota-vault.md) | hiCTF | Hardware forensics | Local check |
 | [The Aggregate Remembers](events/cryovault-2026/qualifier/the-aggregate-remembers.md) | CryoVault 2026 | Machine learning | Local check |
 | [The Alphabet That Wasn't There](events/cryovault-2026/qualifier/the-alphabet-that-wasnt-there.md) | CryoVault 2026 | Forensics | Local check |
 | [The Deletion Echo](events/cryovault-2026/qualifier/the-deletion-echo.md) | CryoVault 2026 | Machine learning | Local check |
@@ -121,11 +169,9 @@ The application or device returned a result. A separate competition verdict is u
 
 | Challenge | Event or group | Discipline | Outcome |
 | --- | --- | --- | --- |
-| [Apex Settlement Engine](events/hictf/challenges/apex-settlement-engine.md) | hiCTF | Binary exploitation | Service response |
 | [bitflip](events/securinets/challenges/bitflip.md) | Securinets | Binary exploitation | Service response |
 | [blinkit](events/sudocrypt/challenges/blinkit.md) | SudoCrypt | Web | Service response |
 | [Blizzard](events/cryovault-2026/finals/blizzard.md) | CryoVault 2026 | Binary exploitation | Service response |
-| [C3 Vault](events/hictf/challenges/c3-vault.md) | hiCTF | Hardware | Service response |
 | [Canonical Sin](events/cryovault-2026/qualifier/canonical-sin.md) | CryoVault 2026 | Web | Service response |
 | [Cassandra](events/cryovault-2026/qualifier/cassandra.md) | CryoVault 2026 | Web | Service response |
 | [crust](events/securinets/challenges/crust.md) | Securinets | Binary exploitation | Service response |
@@ -143,11 +189,9 @@ The application or device returned a result. A separate competition verdict is u
 | [Obsidian](events/sudocrypt/challenges/obsidian.md) | SudoCrypt | Web | Service response |
 | [One More — Endless feed](events/cryovault-2026/finals/one-more-endless-feed.md) | CryoVault 2026 | Web security | Service response |
 | [one-more](events/cryovault-2026/qualifier/one-more.md) | CryoVault 2026 | Cryptography | Service response |
-| [Overgrowth](events/hictf/challenges/overgrowth.md) | hiCTF | Web | Service response |
 | [Pandora’s Box](events/sudocrypt/challenges/pandoras-box.md) | SudoCrypt | Cryptography | Service response |
 | [Poisoned Update](events/cryovault-2026/finals/poisoned-update.md) | CryoVault 2026 | Firmware security | Service response |
 | [Q.E.D. — Prove the Impossible](events/cryovault-2026/finals/q-e-d-prove-the-impossible.md) | CryoVault 2026 | Program verification | Service response |
-| [Quiet Upgrade](events/hictf/challenges/quiet-upgrade.md) | hiCTF | Blockchain | Service response |
 | [Rime Seal](events/cryovault-2026/finals/rime-seal.md) | CryoVault 2026 | Cryptography | Service response |
 | [Rime — Pressure gauge](events/cryovault-2026/finals/rime-pressure-gauge.md) | CryoVault 2026 | Binary exploitation | Service response |
 | [rimefold](events/cryovault-2026/qualifier/rimefold.md) | CryoVault 2026 | Binary exploitation | Service response |
@@ -157,8 +201,6 @@ The application or device returned a result. A separate competition verdict is u
 | [Thaw Ladder](events/cryovault-2026/shared-across-rounds/thaw-ladder.md) | CryoVault 2026 | Industrial control systems | Service response |
 | [The Meridian](events/cryovault-2026/qualifier/the-meridian.md) | CryoVault 2026 | Web | Service response |
 | [the neighbourhood](events/sudocrypt/challenges/the-neighbourhood.md) | SudoCrypt | Memory forensics | Service response |
-| [Titan Relay](events/hictf/challenges/titan-relay.md) | hiCTF | Binary exploitation | Service response |
-| [Warden’s Maze](events/hictf/challenges/wardens-maze.md) | hiCTF | Game analysis | Service response |
 
 ## Reported
 
@@ -184,7 +226,6 @@ A candidate, conflict or missing check prevents a reliable conclusion.
 | Challenge | Event or group | Discipline | Outcome |
 | --- | --- | --- | --- |
 | [Cold Registry](events/cryovault-2026/finals/cold-registry.md) | CryoVault 2026 | Forensics | Unverified |
-| [Dormant Signer](events/hictf/challenges/dormant-signer.md) | hiCTF | Blockchain | Unverified |
 | [FlaGuard](events/cryovault-2026/qualifier/flaguard.md) | CryoVault 2026 | Mobile | Unverified |
 | [Halo](events/cryovault-2026/finals/halo.md) | CryoVault 2026 | Service analysis | Unverified |
 | [Ligatures & Liabilities](events/cryovault-2026/finals/ligatures-liabilities.md) | CryoVault 2026 | Miscellaneous | Unverified |
@@ -230,7 +271,6 @@ The record contains progress or a concrete blocker and no supported final answer
 | [Blind Mason](events/cryovault-2026/qualifier/blind-mason.md) | CryoVault 2026 | Web security | Partial |
 | [Carbon Copy](events/cryovault-2026/round-unspecified/carbon-copy.md) | CryoVault 2026 | Mobile forensics | Partial |
 | [Chiller Historian](events/cryovault-2026/finals/chiller-historian.md) | CryoVault 2026 | Industrial control systems | Partial |
-| [ChronoGrind](events/hictf/challenges/chronogrind.md) | hiCTF | Cryptography | Partial |
 | [CUR53D ENTR0PY](events/securinets/challenges/cur53d-entr0py.md) | Securinets | Reverse engineering | Partial |
 | [d(f(x))/dx](events/sudocrypt/challenges/d-f-x-dx.md) | SudoCrypt | Web | Partial |
 | [deadmentellnotales](events/sudocrypt/challenges/deadmentellnotales.md) | SudoCrypt | Audio forensics | Partial |
@@ -256,7 +296,6 @@ The record contains progress or a concrete blocker and no supported final answer
 | [Nyoom](events/securinets/challenges/nyoom.md) | Securinets | Web | Partial |
 | [Old Calculator](events/securinets/challenges/old-calculator.md) | Securinets | Cryptography | Partial |
 | [Ouroboros](events/hictf/challenges/ouroboros.md) | hiCTF | Web | Partial |
-| [Permission to Open](events/eyesopenctf/challenges/permission-to-open.md) | EyesOpenCTF | AI security | Partial |
 | [Physiological Horror](events/sudocrypt/challenges/physiological-horror.md) | SudoCrypt | Game analysis | Partial |
 | [Quantum Badge, Classical Door](events/cryovault-2026/finals/quantum-badge-classical-door.md) | CryoVault 2026 | Cryptography | Partial |
 | [Quorum](events/cryovault-2026/qualifier/quorum.md) | CryoVault 2026 | Service analysis | Partial |
@@ -290,5 +329,4 @@ Only the prompt, setup or planned investigation is available.
 | [DumPwn](events/unspecified-ctf/challenges/dumpwn.md) | Unspecified CTF | Forensics | No outcome |
 | [Floe](events/cryovault-2026/finals/floe.md) | CryoVault 2026 | Service analysis | No outcome |
 | [Level 1 — Poisoned Relay](events/orion-infosystems/challenges/level-1-poisoned-relay.md) | Orion InfoSystems | Network security | No outcome |
-| [The Choir Seed](events/eyesopenctf/challenges/the-choir-seed.md) | EyesOpenCTF | Browser puzzle | No outcome |
 | [The Game Is a Foot!](events/sherlock-ctf/challenges/the-game-is-a-foot.md) | Sherlock CTF | Web | No outcome |

@@ -2,11 +2,15 @@
 
 # The Choir Seed
 
-**Browser puzzle**  ·  **No outcome**
+**Reverse engineering · 600 points · battlemaker**
 
-Open the challenge workbench and establish the task.
+**Accepted** · Early attempt + result · [CTFd team record](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/teams/141) · Challenge 5
 
-## Investigation
+**Solve time** · 21 November 2026 at 01:22 IST (UTC+05:30)
+
+The first recorded objective was to launch the reverse engineering workbench.
+
+## Initial attempt
 
 The browser remained on the availability check. The waiting screen provided the title but no puzzle material.
 
@@ -14,4 +18,4 @@ Two launches stopped before the puzzle appeared. The first reached the five-minu
 
 ## Outcome
 
-There is no recorded workbench session or answer.
+The early session ended before a successful deployment. CTFd later credited the 600-point solve. The successful run is absent from these notes.

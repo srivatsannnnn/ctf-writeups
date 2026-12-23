@@ -2,7 +2,11 @@
 
 # Meridian’s Shadow
 
-**OSINT**  ·  **Accepted**
+**OSINT · 250 points · battlemaker**
+
+**Accepted** · Investigation notes · [CTFd team record](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/teams/141) · Challenge 18
+
+**Solve time** · 20 November 2026 at 20:18 IST (UTC+05:30)
 
 Trace the offshore facility through public records and distinguish its operator from its controller.
 

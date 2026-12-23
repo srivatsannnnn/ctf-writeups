@@ -2,7 +2,11 @@
 
 # Broken Signals
 
-**File forensics**  ·  **Local check**
+**Forensics · 53 points · Team October**
+
+**Team solve** · Investigation notes · [Official October profile](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a)
+
+**Time from event start** · T+1h 03m
 
 Recover a message from an artifact that standard applications could not open.
 
@@ -32,8 +36,12 @@ with Image.open(BytesIO(repaired)) as im:
 
 This illustrates the signature and image checks. The reported nine-chunk count came from the original investigation.
 
-## Outcome
+## Original investigation
 
 The repaired image displayed the message. It is distinct from the packet capture in Ghost in the Wire.
 
 **Related investigations**  ·  [Ghost in the Wire](ghost-in-the-wire.md)
+
+## Team result
+
+The [published results](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a) confirm that October solved **Broken Signals** for 53 points. The event profile credits the team.

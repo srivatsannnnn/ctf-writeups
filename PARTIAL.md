@@ -2,7 +2,7 @@
 
 # Unfinished investigations
 
-88 entries with partial evidence, an unverified result, a rejected submission or no recorded outcome. Cases eventually resolved appear under their latest supported outcome.
+84 entries with partial evidence, an unverified result, a rejected submission or no recorded outcome. Cases later confirmed on an official solve list appear in [Accepted](OUTCOMES.md#accepted).
 
 ## Partial
 
@@ -14,7 +14,6 @@
 | [Blind Mason](events/cryovault-2026/qualifier/blind-mason.md) | CryoVault 2026 | Web security | Partial |
 | [Carbon Copy](events/cryovault-2026/round-unspecified/carbon-copy.md) | CryoVault 2026 | Mobile forensics | Partial |
 | [Chiller Historian](events/cryovault-2026/finals/chiller-historian.md) | CryoVault 2026 | Industrial control systems | Partial |
-| [ChronoGrind](events/hictf/challenges/chronogrind.md) | hiCTF | Cryptography | Partial |
 | [CUR53D ENTR0PY](events/securinets/challenges/cur53d-entr0py.md) | Securinets | Reverse engineering | Partial |
 | [d(f(x))/dx](events/sudocrypt/challenges/d-f-x-dx.md) | SudoCrypt | Web | Partial |
 | [deadmentellnotales](events/sudocrypt/challenges/deadmentellnotales.md) | SudoCrypt | Audio forensics | Partial |
@@ -40,7 +39,6 @@
 | [Nyoom](events/securinets/challenges/nyoom.md) | Securinets | Web | Partial |
 | [Old Calculator](events/securinets/challenges/old-calculator.md) | Securinets | Cryptography | Partial |
 | [Ouroboros](events/hictf/challenges/ouroboros.md) | hiCTF | Web | Partial |
-| [Permission to Open](events/eyesopenctf/challenges/permission-to-open.md) | EyesOpenCTF | AI security | Partial |
 | [Physiological Horror](events/sudocrypt/challenges/physiological-horror.md) | SudoCrypt | Game analysis | Partial |
 | [Quantum Badge, Classical Door](events/cryovault-2026/finals/quantum-badge-classical-door.md) | CryoVault 2026 | Cryptography | Partial |
 | [Quorum](events/cryovault-2026/qualifier/quorum.md) | CryoVault 2026 | Service analysis | Partial |
@@ -89,7 +87,6 @@
 | Challenge | Event or group | Discipline | Outcome |
 | --- | --- | --- | --- |
 | [Cold Registry](events/cryovault-2026/finals/cold-registry.md) | CryoVault 2026 | Forensics | Unverified |
-| [Dormant Signer](events/hictf/challenges/dormant-signer.md) | hiCTF | Blockchain | Unverified |
 | [FlaGuard](events/cryovault-2026/qualifier/flaguard.md) | CryoVault 2026 | Mobile | Unverified |
 | [Halo](events/cryovault-2026/finals/halo.md) | CryoVault 2026 | Service analysis | Unverified |
 | [Ligatures & Liabilities](events/cryovault-2026/finals/ligatures-liabilities.md) | CryoVault 2026 | Miscellaneous | Unverified |
@@ -109,5 +106,4 @@
 | [DumPwn](events/unspecified-ctf/challenges/dumpwn.md) | Unspecified CTF | Forensics | No outcome |
 | [Floe](events/cryovault-2026/finals/floe.md) | CryoVault 2026 | Service analysis | No outcome |
 | [Level 1 — Poisoned Relay](events/orion-infosystems/challenges/level-1-poisoned-relay.md) | Orion InfoSystems | Network security | No outcome |
-| [The Choir Seed](events/eyesopenctf/challenges/the-choir-seed.md) | EyesOpenCTF | Browser puzzle | No outcome |
 | [The Game Is a Foot!](events/sherlock-ctf/challenges/the-game-is-a-foot.md) | Sherlock CTF | Web | No outcome |

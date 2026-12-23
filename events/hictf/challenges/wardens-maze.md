@@ -2,7 +2,11 @@
 
 # Warden’s Maze
 
-**Game analysis**  ·  **Service response**
+**Miscellaneous · 57 points · Team October**
+
+**Team solve** · Investigation notes · [Official October profile](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a)
+
+**Time from event start** · T+1h 24m
 
 Determine whether the sealed central vault could be reached in the terminal game.
 
@@ -14,6 +18,10 @@ The recorded comparison distinguished the movement rules from the renderer’s b
 
 A visible change on the terminal map did not necessarily mean the movement logic had reached the same state. Comparing local rendering with the map from the hosted run made this discrepancy apparent. The decisive event was the service entering its winning state and issuing a session-specific result, beyond simply drawing an open route.
 
-## Outcome
+## Original investigation
 
 A live win was recorded. No separate scoreboard response appears.
+
+## Team result
+
+The [published results](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a) confirm that October solved **Warden’s Maze** for 57 points. The event profile credits the team.

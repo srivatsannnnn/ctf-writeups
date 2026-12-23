@@ -1,10 +1,12 @@
 # CryoVault 2026
 
+**October · [4th of 36 in the finals](https://ctftime.org/event/3442) with 9,118 points · [20th of 491 in the qualifier](https://ctftime.org/event/3441) with 5,062 points**
+
 [All events](../../README.md) · [By outcome](../../OUTCOMES.md)
 
 138 challenge records. 62 local check · 30 partial · 25 service response · 6 rejected · 6 unverified · 5 reported · 3 no outcome · 1 player confirmed.
 
-The team report is filed under the qualifier based on its event description and the dates of matching investigations. Shared controller briefs appear once. Tasks with the same name and different handouts have separate pages.
+The team report covers the online qualifier on 10–11 October. The offline finals took place on 24–25 October. Shared controller briefs appear once. Tasks with the same name and different handouts have separate pages.
 
 ## Qualifier · 72
 

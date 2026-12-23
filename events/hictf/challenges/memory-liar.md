@@ -2,7 +2,11 @@
 
 # Memory Liar
 
-**Memory forensics**  ·  **Local check**
+**Forensics · 53 points · Team October**
+
+**Team solve** · Investigation notes · [Official October profile](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a)
+
+**Time from event start** · T+1h 02m
 
 Explain why an automated process audit reported a clean workstation.
 
@@ -24,8 +28,12 @@ The extra process was winxnet.exe, PID 1337. Its list entry at physical offset 0
 
 A list traversal answers a reachability question. Searching memory for intact objects answers a different question about what still exists in the capture.
 
-## Outcome
+## Original investigation
 
 Reconstruction reproduced the original bytes exactly. The result was validated locally.
 
 **Related investigations**  ·  [Ghost in RAM](ghost-in-ram.md)
+
+## Team result
+
+The [published results](https://ctf.hiddeninvestigations.net/profile/0289568d-d0f7-47b8-a5d6-73dd663ac29a) confirm that October solved **Memory Liar** for 53 points. The event profile credits the team.

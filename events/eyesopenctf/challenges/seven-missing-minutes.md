@@ -2,7 +2,11 @@
 
 # Seven Missing Minutes
 
-**Incident response**  ·  **Accepted**
+**Forensics · 400 points · battlemaker**
+
+**Accepted** · Investigation notes · [CTFd team record](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/teams/141) · Challenge 10
+
+**Solve time** · 20 November 2026 at 20:29 IST (UTC+05:30)
 
 Rebuild the seven-minute gap in the Port Aurora logs and identify the Act 3 pivot.
 

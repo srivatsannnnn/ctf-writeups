@@ -2,7 +2,11 @@
 
 # Assa’s Maze
 
-**Reverse engineering**  ·  **Accepted**
+**Reverse engineering · 400 points · battlemaker**
+
+**Accepted** · Investigation notes · [CTFd team record](https://eyesopenctf26-094858-91fd03.ctf.ctffactory.com/teams/141) · Challenge 13
+
+**Solve time** · 20 November 2026 at 20:24 IST (UTC+05:30)
 
 Complete the maze and verify the result with the competition platform.
 

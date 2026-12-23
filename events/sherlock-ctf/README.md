@@ -1,5 +1,7 @@
 # Sherlock CTF
 
+**October · [121st of 396 in the Sherlock’d qualifier](https://ctftime.org/event/3543) · 1,150 points**
+
 [All events](../../README.md) · [By outcome](../../OUTCOMES.md)
 
 9 challenge records. 2 partial · 2 local check · 2 rejected · 1 no outcome · 1 reported · 1 unverified.

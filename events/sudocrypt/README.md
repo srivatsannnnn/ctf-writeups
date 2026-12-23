@@ -1,5 +1,7 @@
 # SudoCrypt
 
+**October · [30th in SudoCrypt v16.0](https://ctftime.org/event/3443) · 2,000 points**
+
 [All events](../../README.md) · [By outcome](../../OUTCOMES.md)
 
 23 challenge records. 5 service response · 5 partial · 4 rejected · 4 reported · 3 local check · 2 unverified.
